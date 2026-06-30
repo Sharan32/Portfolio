@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sharan Surpur's personal portfolio showcasing backend engineering, distributed systems, and cloud expertise."
+    />
+    <title>Sharan Surpur | Backend Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="#hero" aria-label="Go to home section">Sharan</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="hero">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Building reliable systems with clarity and care</p>
+            <h1>Hi, I’m <span>Sharan Surpur</span></h1>
+            <p class="hero-role"><span class="typing-text" aria-live="polite"></span></p>
+            <p class="hero-intro">
+              I’m a Computer Science graduate from PES University passionate about backend engineering,
+              distributed systems, cloud computing, and Linux. I enjoy building scalable software,
+              learning system design, and solving challenging engineering problems.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="assets/Sharan_Surpur.pdf" download>Download Resume</a>
+              <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            </div>
+            <div class="social-links" aria-label="Social links">
+              <a href="https://github.com/Sharan32" target="_blank" rel="noreferrer" aria-label="Visit GitHub profile">
+                <img src="assets/icons/github.svg" alt="GitHub" />
+              </a>
+              <a href="https://linkedin.com/in/sharan-surpur" target="_blank" rel="noreferrer" aria-label="Visit LinkedIn profile">
+                <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+              </a>
+              <a href="mailto:sharansurpur32@gmail.com" aria-label="Send an email">
+                <img src="assets/icons/mail.svg" alt="Email" />
+              </a>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <div class="profile-card">
+              <img src="assets/images/profile.svg" alt="Illustrated portrait of Sharan" loading="eager" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Backend engineer focused on dependable systems.</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              I’m Sharan Surpur, a Computer Science graduate from PES University with a strong interest in
+              backend engineering, cloud computing, distributed systems, and Linux.
+            </p>
+            <p>
+              I enjoy designing scalable backend applications, learning system design, and working with
+              cloud infrastructure. My projects focus on networking, cloud technologies, distributed
+              computing, and backend development using Python. 
+            </p>
+            <div class="stats-grid">
+              <article>
+                <strong>3+</strong>
+                <span>Projects</span>
+              </article>
+              <article>
+                <strong>15+</strong>
+                <span>Technologies</span>
+              </article>
+              <article>
+                <strong>8.14</strong>
+                <span>CGPA</span>
+              </article>
+              <article>
+                <strong>B.Tech + Diploma</strong>
+                <span>Education</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Skills</p>
+            <h2>Tools and systems I use every day.</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="card reveal">
+              <h3>Languages</h3>
+              <ul>
+                <li>Python</li>
+                <li>C++</li>
+                <li>Bash</li>
+                <li>SQL</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Backend</h3>
+              <ul>
+                <li>Flask</li>
+                <li>FastAPI</li>
+                <li>REST APIs</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Cloud</h3>
+              <ul>
+                <li>AWS</li>
+                <li>Docker</li>
+                <li>Terraform</li>
+                <li>WireGuard</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Systems</h3>
+              <ul>
+                <li>Linux</li>
+                <li>Computer Networks</li>
+                <li>Operating Systems</li>
+                <li>Distributed Systems</li>
+                <li>System Design</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Tools</h3>
+              <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>QEMU</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Featured Projects</p>
+            <h2>Selected work that reflects my engineering style.</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <img src="assets/images/project-honeypot.svg" alt="Illustration for IoT firmware honeypot" loading="lazy" />
+              <div class="project-content">
+                <h3>IoT Firmware Honeypot System</h3>
+                <p>
+                  Built an IoT firmware honeypot by emulating OpenWrt firmware images using QEMU,
+                  developed an automated firmware booting and interaction pipeline, deployed scalable
+                  honeypot instances on AWS EC2, and analyzed attack telemetry to understand real-world
+                  threats.
+                </p>
+                <div class="chip-row">
+                  <span>Python</span>
+                  <span>Linux</span>
+                  <span>QEMU</span>
+                  <span>AWS EC2</span>
+                  <span>Amazon S3</span>
+                  <span>Networking</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-secondary" href="https://github.com/Sharan32/SmartPot" target="_blank" rel="noreferrer">GitHub</a>
+                  
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img src="assets/images/project-routing.svg" alt="Illustration for multicloud routing project" loading="lazy" />
+              <div class="project-content">
+                <h3>Multicloud Routing &amp; Monitoring System</h3>
+                <p>
+                  Developed a secure multicloud routing solution using WireGuard tunnels for encrypted
+                  communication between distributed cloud nodes. Automated infrastructure provisioning with
+                  Terraform and built Python tools for benchmarking latency, throughput, and uptime.
+                </p>
+                <div class="chip-row">
+                  <span>Python</span>
+                  <span>AWS</span>
+                  <span>Terraform</span>
+                  <span>WireGuard</span>
+                  <span>Bash</span>
+                  <span>Linux</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-secondary" href="https://github.com/Sharan32/Multicloud-Routing" target="_blank" rel="noreferrer">GitHub</a>
+                  
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img src="assets/images/project-cluster.svg" alt="Illustration for distributed systems cluster simulation" loading="lazy" />
+              <div class="project-content">
+                <h3>Distributed Systems Cluster Simulation</h3>
+                <p>
+                  Designed a distributed cluster simulator implementing first-fit, best-fit, and worst-fit
+                  scheduling algorithms. Built REST APIs using Flask, implemented real-time monitoring
+                  with Socket.IO, containerized services with Docker, and evaluated fault tolerance using
+                  Chaos Monkey.
+                </p>
+                <div class="chip-row">
+                  <span>Python</span>
+                  <span>Flask</span>
+                  <span>Docker</span>
+                  <span>Socket.IO</span>
+                  <span>REST APIs</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-secondary" href="https://github.com/Sharan32/Distributed-Systems-Cluster-Simulation" target="_blank" rel="noreferrer">GitHub</a>
+                 
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Focused on building reliable infrastructure and thoughtful product experiences.</h2>
+          </div>
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <h3>Computer Science Graduate</h3>
+                <p class="timeline-meta">2023 – 2026 · PES University</p>
+                <p>
+                  Built a strong foundation in computer science, software engineering principles, and
+                  systems thinking through academic study and hands-on projects.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <h3>Engineering Projects</h3>
+                <p class="timeline-meta">2020 – 2026 · Backend, cloud, and distributed systems</p>
+                <p>
+                  Built projects centered on backend development, cloud infrastructure, networking, and
+                  distributed computing while continuing to strengthen practical engineering skills.
+                </p>
+              </div>
+            </article>
+          </div>
+          
+        </div>
+      </section>
+
+      <section id="certifications" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Certifications</p>
+            <h2>Credentials that reflect my cloud and engineering foundation.</h2>
+          </div>
+          <div class="cert-grid">
+            <article class="card reveal">
+              <h3>AWS Cloud Practitioner (Udemy)</h3>
+              <p>Solid grounding in AWS core services, security, and cloud architecture principles.</p>
+            </article>
+            <article class="card reveal">
+              <h3>AWS Educate – Getting Started with Compute</h3>
+              <p>Exposure to cloud concepts, deployment workflows, and modern infrastructure patterns.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact-shell reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something dependable.</h2>
+            <p>
+              I’m always interested in thoughtful engineering challenges, collaborative teams, and high
+              impact backend work.
+            </p>
+          </div>
+          <div class="contact-details">
+            <a href="mailto:sharansurpur32@gmail.com">sharansurpur32@gmail.com</a>
+            <a href="tel:+917483332083">+91 7483332083</a>
+            <a href="https://www.linkedin.com/in/sharan-surpur/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/Sharan32" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-primary" href="assets/resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <p>Designed &amp; Built by Sharan Surpur</p>
+        <div class="footer-links" aria-label="Footer social links">
+          <a href="https://github.com/Sharan32" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <img src="assets/icons/github.svg" alt="GitHub" />
+          </a>
+          <a href="https://linkedin.com/in/sharan-surpur" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+          </a>
+          <a href="mailto:sharansurpur32@gmail.com" aria-label="Email">
+            <img src="assets/icons/mail.svg" alt="Email" />
+          </a>
+        </div>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <img src="assets/icons/arrow-up.svg" alt="Back to top" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
